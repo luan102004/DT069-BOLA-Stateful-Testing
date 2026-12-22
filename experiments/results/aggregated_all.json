@@ -1,0 +1,89 @@
+{
+  "baseline": {
+    "n": 3,
+    "seeds": [
+      123,
+      42,
+      7
+    ],
+    "bola_findings": {
+      "mean": 0.0,
+      "std": 0.0,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    "elapsed_seconds": {
+      "mean": 29.0,
+      "std": 2.6457513110645907
+    },
+    "total_requests": {
+      "mean": 50.0,
+      "std": 0.0
+    },
+    "path_coverage_pct": {
+      "mean": 31.8,
+      "std": 0.0
+    }
+  },
+  "stateful_single": {
+    "n": 3,
+    "seeds": [
+      123,
+      42,
+      7
+    ],
+    "bola_findings": {
+      "mean": 3.0,
+      "std": 0.0,
+      "values": [
+        3,
+        3,
+        3
+      ]
+    },
+    "elapsed_seconds": {
+      "mean": 19.0,
+      "std": 2.6457513110645907
+    },
+    "total_requests": {
+      "mean": 45.0,
+      "std": 0.0
+    },
+    "path_coverage_pct": {
+      "mean": 45.5,
+      "std": 0.0
+    }
+  },
+  "stateful_multi": {
+    "n": 3,
+    "seeds": [
+      123,
+      42,
+      7
+    ],
+    "bola_findings": {
+      "mean": 5.0,
+      "std": 0.0,
+      "values": [
+        5,
+        5,
+        5
+      ]
+    },
+    "elapsed_seconds": {
+      "mean": 19.0,
+      "std": 2.6457513110645907
+    },
+    "total_requests": {
+      "mean": 55.0,
+      "std": 0.0
+    },
+    "path_coverage_pct": {
+      "mean": 68.2,
+      "std": 0.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+comparison,n_a,n_b,mean_a,mean_b,ci95_a_lo,ci95_a_hi,ci95_b_lo,ci95_b_hi,statistic_U,p_value,cliffs_delta,note
+v0_baseline_vs_v1_stateful_single_findings,5,5,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.009,-1.0,significant
+v0_baseline_vs_v2_stateful_multi_findings,5,5,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.009,-1.0,significant
+v0_baseline_vs_v3_minimize_findings,5,5,0.0,1.0,0.0,0.0,1.0,1.0,0.0,0.009,-1.0,significant
+v2_vs_v3_findings,5,5,1.0,1.0,,,,,12.5,1.0,0.0,same_count

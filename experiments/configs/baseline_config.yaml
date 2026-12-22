@@ -1,0 +1,23 @@
+# Baseline experiment config — Schemathesis stateless
+experiment_id: EXP-01
+variant: baseline
+description: "Schemathesis stateless fuzzing (no state tracking)"
+
+api_url: "http://127.0.0.1:8091"
+schema_url: "http://127.0.0.1:8091/openapi.json"
+
+seeds: [42, 123, 7]
+max_examples: 30
+timeout_seconds: 60
+
+metrics:
+  - path_coverage
+  - total_requests
+  - auth_errors
+  - server_errors
+  - schema_violations
+
+notes: |
+  Baseline sử dụng Schemathesis CLI để sinh random test cases
+  từ OpenAPI spec. Không duy trì state giữa requests, không biết
+  object IDs thật. Dùng để so sánh với stateful approach.

@@ -1,0 +1,23 @@
+{
+  "source": "real_api",
+  "lab_commit": "﻿d32d09972aec7830f5f1d4a5d274cac7aae7eb82",
+  "seed": 4,
+  "variant": "v0_baseline",
+  "started_at": "2026-10-19T18:00:47.513637+00:00",
+  "finished_at": "2026-10-19T18:00:49.014829+00:00",
+  "runtime_s": 1.5,
+  "requests": 8,
+  "cpu_percent_mean": 0.0,
+  "rss_mb_max": 34.6,
+  "findings": [],
+  "metrics": {
+    "unique_bola_findings": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0,
+    "fpr": 0.0
+  },
+  "note": "Chay bang fallback runner (requests truc tiep). Du lieu that tu real API."
+}

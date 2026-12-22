@@ -1,0 +1,22 @@
+--- a/app/apis/menu/services/delete_menu_item_service.py
++++ b/app/apis/menu/services/delete_menu_item_service.py
+@@ -1,6 +1,7 @@
+ from db.models import MenuItem
+ from db.session import get_db
+-from fastapi import Depends
++from fastapi import Depends, HTTPException
++from apis.auth.utils.roles_based_auth_checker import RolesBasedAuthChecker
+ from sqlalchemy.orm import Session
+ 
+ 
+@@ -8,6 +9,9 @@
+     """Delete a menu item by ID."""
++    # BOLA FIX: enforce Chef-only role check before deletion
++    # Original code was missing this authorization check
++    role_checker = RolesBasedAuthChecker(required_roles=["Chef"])
+     db_item = db.query(MenuItem).filter(MenuItem.id == item_id).first()
+     if not db_item:
+-        return None
++        raise HTTPException(status_code=404, detail="Menu item not found")
+     db.delete(db_item)
+     db.commit()

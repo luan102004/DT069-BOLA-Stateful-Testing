@@ -1,0 +1,372 @@
+{
+  "endpoints": [
+    {
+      "path": "/auth/token",
+      "method": "POST",
+      "category": "AUTH",
+      "required_roles": [],
+      "has_object_id": false,
+      "resource_type": "auth",
+      "path_params": [],
+      "description": "Login (get JWT token)"
+    },
+    {
+      "path": "/auth/register",
+      "method": "POST",
+      "category": "AUTH",
+      "required_roles": [],
+      "has_object_id": false,
+      "resource_type": "auth",
+      "path_params": [],
+      "description": "Register new Customer account"
+    },
+    {
+      "path": "/auth/profile",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Customer",
+        "Employee",
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "auth",
+      "path_params": [],
+      "description": "Get own profile"
+    },
+    {
+      "path": "/auth/profile",
+      "method": "PUT",
+      "category": "UPDATE",
+      "required_roles": [
+        "Customer",
+        "Employee",
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "auth",
+      "path_params": [],
+      "description": "Update own profile"
+    },
+    {
+      "path": "/auth/profile",
+      "method": "PATCH",
+      "category": "UPDATE",
+      "required_roles": [
+        "Customer",
+        "Employee",
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "profile",
+      "path_params": [],
+      "description": "Patch own profile (BOLA level_2: unrestricted profile update IDOR)"
+    },
+    {
+      "path": "/auth/reset-password",
+      "method": "POST",
+      "category": "AUTH",
+      "required_roles": [],
+      "has_object_id": false,
+      "resource_type": "auth",
+      "path_params": [],
+      "description": "Request password reset"
+    },
+    {
+      "path": "/auth/reset-password/new-password",
+      "method": "POST",
+      "category": "AUTH",
+      "required_roles": [],
+      "has_object_id": false,
+      "resource_type": "auth",
+      "path_params": [],
+      "description": "Set new password with reset token"
+    },
+    {
+      "path": "/menu",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [],
+      "has_object_id": false,
+      "resource_type": "menu",
+      "path_params": [],
+      "description": "Get all menu items (public)"
+    },
+    {
+      "path": "/menu",
+      "method": "POST",
+      "category": "CREATE",
+      "required_roles": [
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "menu",
+      "path_params": [],
+      "description": "Create menu item (Chef only)"
+    },
+    {
+      "path": "/menu/{item_id}",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [],
+      "has_object_id": true,
+      "resource_type": "menu",
+      "path_params": [
+        "item_id"
+      ],
+      "description": "Get single menu item (public)"
+    },
+    {
+      "path": "/menu/{item_id}",
+      "method": "PUT",
+      "category": "UPDATE",
+      "required_roles": [
+        "Chef"
+      ],
+      "has_object_id": true,
+      "resource_type": "menu",
+      "path_params": [
+        "item_id"
+      ],
+      "description": "Update menu item (Chef only) — level_1: unrestricted deletion"
+    },
+    {
+      "path": "/menu/{item_id}",
+      "method": "DELETE",
+      "category": "DELETE",
+      "required_roles": [
+        "Chef"
+      ],
+      "has_object_id": true,
+      "resource_type": "menu",
+      "path_params": [
+        "item_id"
+      ],
+      "description": "Delete menu item (Chef only) — level_1: unrestricted deletion BOLA"
+    },
+    {
+      "path": "/orders",
+      "method": "POST",
+      "category": "CREATE",
+      "required_roles": [
+        "Customer"
+      ],
+      "has_object_id": false,
+      "resource_type": "orders",
+      "path_params": [],
+      "description": "Create order (Customer only)"
+    },
+    {
+      "path": "/orders",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Customer",
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "orders",
+      "path_params": [],
+      "description": "List own orders"
+    },
+    {
+      "path": "/orders/{order_id}",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Customer",
+        "Employee",
+        "Chef"
+      ],
+      "has_object_id": true,
+      "resource_type": "orders",
+      "path_params": [
+        "order_id"
+      ],
+      "description": "Get specific order — BOLA target (horizontal)"
+    },
+    {
+      "path": "/orders/{order_id}/status",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Customer",
+        "Employee",
+        "Chef"
+      ],
+      "has_object_id": true,
+      "resource_type": "orders",
+      "path_params": [
+        "order_id"
+      ],
+      "description": "Get order status — BOLA target"
+    },
+    {
+      "path": "/orders/delivery",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Employee"
+      ],
+      "has_object_id": false,
+      "resource_type": "orders",
+      "path_params": [],
+      "description": "Get orders for delivery (Employee only) — vertical BOLA"
+    },
+    {
+      "path": "/users/{user_id}/role",
+      "method": "PUT",
+      "category": "UPDATE",
+      "required_roles": [
+        "Chef"
+      ],
+      "has_object_id": true,
+      "resource_type": "users",
+      "path_params": [
+        "user_id"
+      ],
+      "description": "Update user role (Chef only) — level_3: privilege escalation"
+    },
+    {
+      "path": "/referrals",
+      "method": "POST",
+      "category": "CREATE",
+      "required_roles": [
+        "Customer"
+      ],
+      "has_object_id": false,
+      "resource_type": "referrals",
+      "path_params": [],
+      "description": "Create referral code"
+    },
+    {
+      "path": "/referrals/{code}",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Customer"
+      ],
+      "has_object_id": true,
+      "resource_type": "referrals",
+      "path_params": [
+        "code"
+      ],
+      "description": "Get referral by code"
+    },
+    {
+      "path": "/admin/disk-stats",
+      "method": "GET",
+      "category": "READ",
+      "required_roles": [
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "admin",
+      "path_params": [],
+      "description": "Get disk stats (Chef only) — level_4/5 vuln"
+    },
+    {
+      "path": "/admin/reset-chef-password",
+      "method": "POST",
+      "category": "AUTH",
+      "required_roles": [
+        "Chef"
+      ],
+      "has_object_id": false,
+      "resource_type": "admin",
+      "path_params": [],
+      "description": "Reset chef password (Chef only) — critical"
+    },
+    {
+      "path": "/healthcheck",
+      "method": "GET",
+      "category": "HEALTH",
+      "required_roles": [],
+      "has_object_id": false,
+      "resource_type": "health",
+      "path_params": [],
+      "description": "Healthcheck (public)"
+    }
+  ],
+  "dependencies": [
+    {
+      "source": "POST /auth/token",
+      "target": "GET /orders/{order_id}",
+      "type": "requires_auth"
+    },
+    {
+      "source": "POST /orders",
+      "target": "GET /orders/{order_id}",
+      "type": "creates_id_for"
+    },
+    {
+      "source": "POST /orders",
+      "target": "GET /orders/{order_id}/status",
+      "type": "creates_id_for"
+    },
+    {
+      "source": "POST /menu",
+      "target": "DELETE /menu/{item_id}",
+      "type": "creates_id_for"
+    },
+    {
+      "source": "POST /menu",
+      "target": "PUT /menu/{item_id}",
+      "type": "creates_id_for"
+    },
+    {
+      "source": "POST /auth/register",
+      "target": "POST /auth/token",
+      "type": "creates_id_for"
+    }
+  ],
+  "resource_groups": {
+    "auth": [
+      "POST /auth/token",
+      "POST /auth/register",
+      "GET /auth/profile",
+      "PUT /auth/profile",
+      "POST /auth/reset-password",
+      "POST /auth/reset-password/new-password"
+    ],
+    "profile": [
+      "PATCH /auth/profile"
+    ],
+    "menu": [
+      "GET /menu",
+      "POST /menu",
+      "GET /menu/{item_id}",
+      "PUT /menu/{item_id}",
+      "DELETE /menu/{item_id}"
+    ],
+    "orders": [
+      "POST /orders",
+      "GET /orders",
+      "GET /orders/{order_id}",
+      "GET /orders/{order_id}/status",
+      "GET /orders/delivery"
+    ],
+    "users": [
+      "PUT /users/{user_id}/role"
+    ],
+    "referrals": [
+      "POST /referrals",
+      "GET /referrals/{code}"
+    ],
+    "admin": [
+      "GET /admin/disk-stats",
+      "POST /admin/reset-chef-password"
+    ],
+    "health": [
+      "GET /healthcheck"
+    ]
+  },
+  "bola_candidates": [
+    "PUT /menu/{item_id}",
+    "DELETE /menu/{item_id}",
+    "GET /orders/{order_id}",
+    "GET /orders/{order_id}/status",
+    "PUT /users/{user_id}/role",
+    "GET /referrals/{code}"
+  ]
+}

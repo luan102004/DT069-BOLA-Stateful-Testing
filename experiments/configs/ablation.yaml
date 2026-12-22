@@ -1,0 +1,7 @@
+# EXP-04: bỏ từng thành phần của V3, chạy đủ >=3 seed mỗi cấu hình
+variants:
+  - v3_full
+  - v3_no_ownership_model
+  - v3_no_content_oracle
+  - v3_no_minimize
+seeds: [1, 2, 3, 4, 5]

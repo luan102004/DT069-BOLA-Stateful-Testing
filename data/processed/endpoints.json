@@ -1,0 +1,231 @@
+{
+  "openapi_version": "3.1.0",
+  "title": "Damn Vulnerable RESTaurant",
+  "total_endpoints": 21,
+  "endpoints": [
+    {
+      "path": "/healthcheck",
+      "method": "GET",
+      "summary": "Healthcheck",
+      "tags": [
+        "healthcheck"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/menu",
+      "method": "GET",
+      "summary": "Get Menu",
+      "tags": [
+        "menu"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/menu",
+      "method": "PUT",
+      "summary": "Create Menu Item",
+      "tags": [
+        "menu"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/menu/{item_id}",
+      "method": "DELETE",
+      "summary": "Delete Menu Item",
+      "tags": [
+        "menu"
+      ],
+      "has_object_id": true,
+      "parameters": [
+        "item_id"
+      ]
+    },
+    {
+      "path": "/menu/{item_id}",
+      "method": "PUT",
+      "summary": "Update Menu Item",
+      "tags": [
+        "menu"
+      ],
+      "has_object_id": true,
+      "parameters": [
+        "item_id"
+      ]
+    },
+    {
+      "path": "/orders",
+      "method": "POST",
+      "summary": "Create Order",
+      "tags": [
+        "orders"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/orders",
+      "method": "GET",
+      "summary": "Get Orders",
+      "tags": [
+        "orders"
+      ],
+      "has_object_id": false,
+      "parameters": [
+        "skip",
+        "limit"
+      ]
+    },
+    {
+      "path": "/orders/{order_id}",
+      "method": "GET",
+      "summary": "Get Order",
+      "tags": [
+        "orders"
+      ],
+      "has_object_id": true,
+      "parameters": [
+        "order_id"
+      ]
+    },
+    {
+      "path": "/orders/status/{order_id}",
+      "method": "GET",
+      "summary": "Get Order Status",
+      "tags": [
+        "orders"
+      ],
+      "has_object_id": true,
+      "parameters": [
+        "order_id"
+      ]
+    },
+    {
+      "path": "/profile",
+      "method": "GET",
+      "summary": "Get Profile",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/profile",
+      "method": "PUT",
+      "summary": "Update Profile",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/profile",
+      "method": "PATCH",
+      "summary": "Patch Profile",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/token",
+      "method": "POST",
+      "summary": "Get Token",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/register",
+      "method": "POST",
+      "summary": "Register User",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/reset-password",
+      "method": "POST",
+      "summary": "Reset Password",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/reset-password/new-password",
+      "method": "POST",
+      "summary": "Set New Password",
+      "tags": [
+        "auth"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/admin/stats/disk",
+      "method": "GET",
+      "summary": "Get Disk Usage Stats",
+      "tags": [
+        "admin"
+      ],
+      "has_object_id": false,
+      "parameters": [
+        "parameters"
+      ]
+    },
+    {
+      "path": "/users/update_role",
+      "method": "PUT",
+      "summary": "Update User Role",
+      "tags": [
+        "users"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/referral-code",
+      "method": "GET",
+      "summary": "Get Referral Code Endpoint",
+      "tags": [
+        "referrals"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/apply-referral",
+      "method": "POST",
+      "summary": "Apply Referral Code",
+      "tags": [
+        "referrals"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    },
+    {
+      "path": "/discount-coupons",
+      "method": "GET",
+      "summary": "Get Discount Coupons",
+      "tags": [
+        "referrals"
+      ],
+      "has_object_id": false,
+      "parameters": []
+    }
+  ],
+  "source": "api_server"
+}

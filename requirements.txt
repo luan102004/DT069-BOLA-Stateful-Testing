@@ -1,0 +1,12 @@
+schemathesis
+requests
+httpx
+pydantic
+pyyaml
+numpy
+pandas
+scipy
+matplotlib
+pytest
+pytest-cov
+hypothesis

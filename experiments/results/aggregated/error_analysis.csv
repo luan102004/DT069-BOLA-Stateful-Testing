@@ -1,0 +1,3 @@
+id,endpoint,method,sequence_minimal,gt_label,variant_fail,root_cause,mitigation_or_limit,note
+FP_001,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY - can chay Docker de co du lieu that
+FN_001,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY,CHUA_CHAY - can chay Docker de co du lieu that

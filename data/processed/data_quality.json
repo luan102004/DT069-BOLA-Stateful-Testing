@@ -1,0 +1,22 @@
+{
+  "total_endpoints": 21,
+  "by_method": {
+    "GET": 9,
+    "PUT": 4,
+    "DELETE": 1,
+    "POST": 6,
+    "PATCH": 1
+  },
+  "unique_tags": [
+    "admin",
+    "auth",
+    "healthcheck",
+    "menu",
+    "orders",
+    "referrals",
+    "users"
+  ],
+  "endpoints_with_object_id": 4,
+  "endpoints_without_object_id": 17,
+  "source": "api_server"
+}

@@ -1,0 +1,22 @@
+--- a/app/apis/auth/services/patch_profile_service.py
++++ b/app/apis/auth/services/patch_profile_service.py
+@@ -1,6 +1,7 @@
+ from db.models import User
+ from db.session import get_db
+-from fastapi import Depends
++from fastapi import Depends, HTTPException
++from apis.auth.utils import get_current_user
+ from sqlalchemy.orm import Session
+ 
+ 
+@@ -8,6 +9,10 @@
+     """Patch user profile."""
+-    # VULNERABLE: uses user_id from request body, not from token
+-    user = db.query(User).filter(User.id == data.user_id).first()
++    # IDOR FIX: ignore user_id from request body
++    # Always use the authenticated user's ID from the JWT token
++    user = db.query(User).filter(User.id == current_user.id).first()
++    if not user:
++        raise HTTPException(status_code=404, detail="User not found")
+     if data.first_name:
+         user.first_name = data.first_name

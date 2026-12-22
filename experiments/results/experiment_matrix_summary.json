@@ -1,0 +1,23 @@
+{
+  "mode": "OFFLINE_SIMULATION",
+  "note": "[SIMULATED] API was not available. Results based on source code analysis.",
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "variants": [
+    "baseline",
+    "stateful_single",
+    "stateful_multi"
+  ],
+  "completed_at": "2026-11-03T04:41:48.340079+00:00",
+  "known_bola_count": 5,
+  "known_bola_sources": [
+    "app/apis/orders/ \u2014 no customer_id filtering",
+    "app/apis/orders/ \u2014 status endpoint lacks ownership check",
+    "app/tests/vulns/level_1_unrestricted_menu_item_deletion_BOLA.py",
+    "app/tests/vulns/level_2_unrestricted_profile_update_IDOR.py",
+    "app/tests/vulns/level_3_mass_assignment_IDOR.py"
+  ]
+}

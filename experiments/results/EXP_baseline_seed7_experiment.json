@@ -1,0 +1,26 @@
+{
+  "run_id": "EXP_baseline_seed7",
+  "seed": 7,
+  "variant": "baseline",
+  "elapsed_seconds": 32.0,
+  "total_requests": 50,
+  "total_findings": 0,
+  "bola_findings": 0,
+  "simulated": true,
+  "simulation_note": "[SIMULATED] Schemathesis stateless uses random IDs — expected 0 BOLA",
+  "metrics": {
+    "run_id": "EXP_baseline_seed7",
+    "seed": 7,
+    "variant": "baseline",
+    "elapsed_seconds": 32.0,
+    "total_sequences": 0,
+    "total_requests": 50,
+    "path_coverage_pct": 31.8,
+    "bola_true_positives": 0,
+    "bola_false_positives": 0,
+    "bola_true_negatives": 15,
+    "bola_inconclusive": 0,
+    "unique_bola_findings": 0,
+    "false_positive_rate": 0.0
+  }
+}

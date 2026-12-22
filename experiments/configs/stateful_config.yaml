@@ -1,0 +1,56 @@
+# Stateful experiment config — Multi-role BOLA detection
+experiment_id: EXP-03
+variant: stateful_multi
+description: "Stateful multi-role BOLA testing (horizontal + vertical)"
+
+api_url: "http://127.0.0.1:8091"
+
+seeds: [42, 123, 7]
+timeout_seconds: 300
+
+test_accounts:
+  - label: customer_a
+    role: Customer
+    purpose: victim (horizontal BOLA)
+  - label: customer_b
+    role: Customer
+    purpose: attacker (horizontal BOLA)
+  - label: customer_c
+    role: Customer
+    purpose: additional victim
+  - label: employee
+    role: Employee
+    purpose: vertical BOLA target
+  - label: chef
+    role: Chef
+    purpose: admin, vertical BOLA target
+
+bola_testing:
+  horizontal: true
+  vertical: true
+  unauthenticated: true
+
+oracle:
+  public_endpoints_excluded: true
+  false_positive_filter: true
+  deduplication: "endpoint_pattern+attacker_role+victim_role+bola_type"
+
+minimizer:
+  enabled: true
+  max_iterations: 15
+  strategy: delta_debugging
+
+metrics:
+  - path_coverage
+  - unique_bola_findings
+  - false_positive_rate
+  - total_requests
+  - elapsed_seconds
+  - cpu_usage
+  - ram_usage
+
+notes: |
+  Stateful multi-role experiment: tạo objects với user A,
+  sau đó thử truy cập với user B (cùng role = horizontal BOLA)
+  hoặc user có role thấp hơn (vertical BOLA).
+  So sánh với baseline (EXP-01).

@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.env
+*.env
+*.log
+
+# Khong dua file Word bao cao len GitHub cho den khi kiem tra xong
+*.docx
+
+# Khong dua file nen va prompt noi bo len GitHub
+DT069*.zip
+PROMPT_AI_DT069.md
+
+# Khong dua repo con (co the clone bang script setup)
+data/raw/Damn-Vulnerable-RESTaurant-API-Game/
+experiments/logs/*
+!experiments/logs/.gitkeep
+
+# Khong dua ban tam thoi web UI (project chi dung CLI/pytest)
+web_ui/
+run_web_ui.py
+run_web_ui.bat

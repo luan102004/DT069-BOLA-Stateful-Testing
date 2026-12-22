@@ -1,0 +1,52 @@
+{
+  "run_id": "EXP_stateful_single_seed7",
+  "seed": 7,
+  "variant": "stateful_single",
+  "elapsed_seconds": 22.0,
+  "total_requests": 45,
+  "total_findings": 11,
+  "bola_findings": 3,
+  "simulated": true,
+  "simulation_note": "[SIMULATED] Based on source code analysis of DVR API known vulnerabilities",
+  "metrics": {
+    "run_id": "EXP_stateful_single_seed7",
+    "seed": 7,
+    "variant": "stateful_single",
+    "elapsed_seconds": 22.0,
+    "total_sequences": 8,
+    "total_requests": 45,
+    "path_coverage_pct": 45.5,
+    "bola_true_positives": 3,
+    "bola_false_positives": 0,
+    "bola_true_negatives": 8,
+    "bola_inconclusive": 1,
+    "unique_bola_findings": 3,
+    "false_positive_rate": 0.0
+  },
+  "findings_detail": [
+    {
+      "endpoint": "GET /orders/{order_id}",
+      "bola_type": "HORIZONTAL",
+      "attacker_role": "Customer",
+      "victim_role": "Customer",
+      "description": "Customer B can read Customer A's order (missing ownership check)",
+      "source_evidence": "app/apis/orders/ — no customer_id filtering"
+    },
+    {
+      "endpoint": "GET /orders/{order_id}/status",
+      "bola_type": "HORIZONTAL",
+      "attacker_role": "Customer",
+      "victim_role": "Customer",
+      "description": "Order status accessible by any authenticated user",
+      "source_evidence": "app/apis/orders/ — status endpoint lacks ownership check"
+    },
+    {
+      "endpoint": "DELETE /menu/{item_id}",
+      "bola_type": "VERTICAL",
+      "attacker_role": "Customer",
+      "victim_role": "Chef",
+      "description": "Customer can delete menu items (level_1 vuln)",
+      "source_evidence": "app/tests/vulns/level_1_unrestricted_menu_item_deletion_BOLA.py"
+    }
+  ]
+}
