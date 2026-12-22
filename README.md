@@ -1,20 +1,20 @@
 # DT069 — Kiểm thử tự động có trạng thái phát hiện lỗ hổng BOLA trên RESTful API
 
-Đồ án môn **An toàn và Bảo mật Hệ thống Thông tin (2026–2027)** — Trường Đại học Tài nguyên và Môi trường TP. Hồ Chí Minh (Khoa Công nghệ Thông tin).
+Kho mã nguồn đồ án môn **An toàn và Bảo mật Hệ thống Thông tin (2026–2027)** — Trường Đại học Tài nguyên và Môi trường TP. Hồ Chí Minh (Khoa Công nghệ Thông tin).
 
 ## Thông tin đề tài
 
 | Mục | Nội dung |
 |-----|----------|
 | **Mã đề tài** | DT069 |
-| **Sinh viên thực hiện** | Lưu Gia Luân (Lớp: CNPM_1) |
+| **Sinh viên thực hiện** | Lưu Gia Luân (Lớp: CNPM1) |
 | **Giảng viên hướng dẫn** | Thầy Phạm Trọng Huynh |
 | **Bài báo tham chiếu** | Jones, P., Williams, L., & Anthi, E. (2026). *The anatomy of an access control reader: a cybersecurity perspective*. Journal of Cybersecurity, 12(1), tyag008, Oxford University Press (DOI: 10.1093/cybsec/tyag008) |
 | **Hệ thống mục tiêu** | Damn Vulnerable RESTaurant API Game (FastAPI + PostgreSQL, Docker, GPL-3.0) |
 | **Công cụ sử dụng** | Python >= 3.10, Pytest, Schemathesis, Requests, HTTPX, Hypothesis, Docker Compose |
 | **Địa chỉ Lab cục bộ** | `http://127.0.0.1:8091` |
 
-## Cấu trúc thư mục
+## Cấu trúc mã nguồn
 
 | Thư mục / Tệp | Nội dung |
 |---------------|----------|
@@ -23,12 +23,9 @@
 | `fixed_version/` | 3 bản vá bảo mật (`fix_order_bola.patch`, `fix_menu_bola.patch`, `fix_profile_idor.patch`), `DIFF.patch` và `regression_tests/` |
 | `data/` | `raw/openapi.json` (đặc tả OpenAPI), `processed/` (endpoints, đồ thị phụ thuộc, thống kê), `ground_truth/` (5 lỗ hổng BOLA đã xác minh), `manifest/` |
 | `experiments/` | Cấu hình YAML (`configs/`), kết quả 20 lượt chạy JSON thô (`results/raw/`), bảng tổng hợp (`results/aggregated/summary.csv`, `stats_tests.csv`, `ablation.csv`) |
-| `scripts/` | Các script chuẩn bị dữ liệu, chạy thực nghiệm, tổng hợp kết quả và sinh biểu đồ/sơ đồ |
-| `docs/` | Mô hình giải phẫu, mô hình kẻ tấn công, mô hình đe dọa, đạo đức thực nghiệm, ghi chú bài báo và các hình ảnh gốc (`paper_notes/figures/`) |
-| `slides/` | Slide trình bày và thư mục `slides/charts/` chứa toàn bộ biểu đồ, sơ đồ khối và ảnh chụp kết quả kiểm thử |
-| `report/` | Báo cáo Markdown và bảng đối chiếu |
-| `docker/` | Cấu hình và hướng dẫn chạy môi trường Docker |
-| `demo/` | Kịch bản hướng dẫn demo |
+| `scripts/` | Các script chạy project: thiết lập lab, chuẩn bị dữ liệu, chạy thực nghiệm, tổng hợp kết quả |
+| `docker/` | Hướng dẫn cấu hình môi trường Docker |
+| `pyproject.toml`, `requirements.txt` | Cấu hình gói Python, Pytest và danh sách thư viện phụ thuộc |
 
 ## Hướng dẫn cài đặt và chạy chương trình
 
@@ -55,9 +52,7 @@ python -m pytest tests/unit tests/negative -v
 
 Kết quả kiểm chứng hiện tại: **31 passed, 1 warning in 0.82s**.
 
-### 3. Dựng môi trường Lab Docker (Tùy chọn khi chạy thực nghiệm trực tiếp)
-
-Clone ứng dụng mục tiêu **Damn Vulnerable RESTaurant API Game** vào `data/raw/Damn-Vulnerable-RESTaurant-API-Game` và khởi chạy bằng Docker Compose:
+### 3. Dựng môi trường Lab Docker (chạy thực nghiệm trực tiếp)
 
 ```bash
 git clone https://github.com/theowni/Damn-Vulnerable-RESTaurant-API-Game.git data/raw/Damn-Vulnerable-RESTaurant-API-Game
@@ -66,7 +61,7 @@ docker compose up -d --build
 cd ../../..
 ```
 
-API Lab sẽ chạy cục bộ tại `http://127.0.0.1:8091` (xem tài liệu Swagger tại `http://127.0.0.1:8091/docs`).
+API Lab sẽ chạy cục bộ tại `http://127.0.0.1:8091`.
 
 ### 4. Chuẩn bị dữ liệu, chạy thực nghiệm và tổng hợp kết quả
 
