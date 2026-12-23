@@ -1,0 +1,259 @@
+<mxfile host="Electron" type="device">
+  <diagram name="Hinh 3.9 - Sequence Diagram BOLA" id="dt069-access-flow">
+    <mxGraphModel dx="1600" dy="960" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="960" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t_2" value="Biểu đồ tuần tự: Phát hiện lỗ hổng BOLA ngang trên GET /orders/{order_id}" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="324.5" y="14.5" width="951" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="act_3" value="&lt;b&gt;:Customer A&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13.5px;color:#222222;&quot;&gt;(Victim)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=15.5;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="34" y="68" width="192" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_4" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#555555;strokeWidth=1.6;startArrow=none;endArrow=none;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="130" as="sourcePoint" />
+            <mxPoint x="130" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_5" value="&lt;b&gt;:Customer B&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13.5px;color:#222222;&quot;&gt;(Attacker)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=15.5;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="279" y="68" width="192" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_6" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#555555;strokeWidth=1.6;startArrow=none;endArrow=none;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="130" as="sourcePoint" />
+            <mxPoint x="375" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_7" value="&lt;b&gt;:FastAPI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13.5px;color:#222222;&quot;&gt;Router&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=15.5;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="554" y="68" width="192" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_8" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#555555;strokeWidth=1.6;startArrow=none;endArrow=none;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="130" as="sourcePoint" />
+            <mxPoint x="650" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_9" value="&lt;b&gt;:OrderService&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13.5px;color:#222222;&quot;&gt;(ACU)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=15.5;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="839" y="68" width="192" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_10" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#555555;strokeWidth=1.6;startArrow=none;endArrow=none;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="130" as="sourcePoint" />
+            <mxPoint x="935" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_11" value="&lt;b&gt;:PostgreSQL&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13.5px;color:#222222;&quot;&gt;DB&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=15.5;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="68" width="192" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_12" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#555555;strokeWidth=1.6;startArrow=none;endArrow=none;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1230" y="130" as="sourcePoint" />
+            <mxPoint x="1230" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_13" value="&lt;b&gt;:BolaOracle&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=15.5;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1379" y="68" width="192" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_14" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#555555;strokeWidth=1.6;startArrow=none;endArrow=none;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1475" y="130" as="sourcePoint" />
+            <mxPoint x="1475" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_15" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="644" y="175" width="12" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="r_16" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="929" y="305" width="12" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="r_17" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1224" y="342" width="12" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_18" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="185" as="sourcePoint" />
+            <mxPoint x="644" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_19" value="1. POST /auth/token (user A)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="289.5" y="162.5" width="195" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_20" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="644" y="232" as="sourcePoint" />
+            <mxPoint x="130" y="232" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_21" value="2. 200 OK { token_A }" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="313.0" y="209.5" width="148" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_22" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="278" as="sourcePoint" />
+            <mxPoint x="644" y="278" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_23" value="3. POST /orders (Bearer token_A)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="276.5" y="255.5" width="221" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_24" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="656" y="318" as="sourcePoint" />
+            <mxPoint x="929" y="318" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_25" value="4. create_order(user_A)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="711.5" y="295.5" width="162" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_26" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="941" y="354" as="sourcePoint" />
+            <mxPoint x="1224" y="354" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_27" value="5. INSERT orders (customer_id=A)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="972.0" y="331.5" width="221" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_28" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1224" y="390" as="sourcePoint" />
+            <mxPoint x="941" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_29" value="6. order_id = 42" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1025.0" y="367.5" width="115" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_30" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="929" y="426" as="sourcePoint" />
+            <mxPoint x="656" y="426" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_31" value="7. Order #42" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="748.0" y="403.5" width="89" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_32" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="644" y="455" as="sourcePoint" />
+            <mxPoint x="130" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_33" value="8. 200 OK { id: 42 }" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="316.0" y="432.5" width="142" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_34" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=none;dashed=1;dashPattern=4 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="496" as="sourcePoint" />
+            <mxPoint x="1555" y="496" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_35" value="Giai đoạn tấn công &amp; phán định" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ECECEC;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=14.5;fontColor=#000000;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="620" y="480" width="360" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="r_36" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="644" y="540" width="12" height="275" as="geometry" />
+        </mxCell>
+        <mxCell id="r_37" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="929" y="678" width="12" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="r_38" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1224" y="712" width="12" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="r_39" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.6;fontFamily=Times New Roman;fontSize=14;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1469" y="840" width="12" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="e_40" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="548" as="sourcePoint" />
+            <mxPoint x="644" y="548" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_41" value="9. POST /auth/token (user B)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="412.0" y="525.5" width="195" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_42" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="644" y="592" as="sourcePoint" />
+            <mxPoint x="375" y="592" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_43" value="10. 200 OK { token_B }" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="432.0" y="569.5" width="155" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_44" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="640" as="sourcePoint" />
+            <mxPoint x="644" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_45" value="11. GET /orders/42 (Bearer token_B)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="389.0" y="617.5" width="241" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_46" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="656" y="682" as="sourcePoint" />
+            <mxPoint x="929" y="682" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_47" value="12. get_order(42) [Thiếu kiểm tra owner]" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="655.5" y="659.5" width="274" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_48" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="941" y="718" as="sourcePoint" />
+            <mxPoint x="1224" y="718" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_49" value="13. SELECT * FROM orders WHERE id=42" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="958.5" y="695.5" width="248" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_50" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1224" y="752" as="sourcePoint" />
+            <mxPoint x="941" y="752" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_51" value="14. Trả về đơn hàng của A" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="995.0" y="729.5" width="175" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_52" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="929" y="786" as="sourcePoint" />
+            <mxPoint x="656" y="786" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_53" value="15. Order #42 (victim A)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="708.5" y="763.5" width="168" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_54" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="644" y="815" as="sourcePoint" />
+            <mxPoint x="375" y="815" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_55" value="16. 200 OK + data của A" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="428.5" y="792.5" width="162" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_56" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="855" as="sourcePoint" />
+            <mxPoint x="1469" y="855" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_57" value="17. evaluate_attack_step(resp=200, owner=A, actor=B)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="745.5" y="832.5" width="353" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="e_58" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1469" y="888" as="sourcePoint" />
+            <mxPoint x="375" y="888" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lb_59" value="18. FindingType.TRUE_POSITIVE (BOLA ngang)" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=none;fillColor=#FFFFFF;fontFamily=Times New Roman;fontSize=13.5;fontColor=#000000;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="778.5" y="865.5" width="287" height="17" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

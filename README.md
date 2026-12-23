@@ -25,6 +25,7 @@ Kho mã nguồn đồ án môn **An toàn và Bảo mật Hệ thống Thông ti
 | `experiments/` | Cấu hình YAML (`configs/`), kết quả 20 lượt chạy JSON thô (`results/raw/`), bảng tổng hợp (`results/aggregated/summary.csv`, `stats_tests.csv`, `ablation.csv`) |
 | `scripts/` | Các script chạy project: thiết lập lab, chuẩn bị dữ liệu, chạy thực nghiệm, tổng hợp kết quả |
 | `docker/` | Hướng dẫn cấu hình môi trường Docker |
+| `docs/` | Tài liệu kỹ thuật đề tài (`ANATOMY_MODEL.md`, `ATTACKER_MODEL.md`, `ETHICS_AND_SAFETY.md`, `DECISION_LOG.md`, `PAPER_MISMATCH_NOTE.md`, `REPRODUCTION_CARD.md`, `RESEARCH_PLAN.md`, `threat_model/`, `paper_notes/`), 21 hình ảnh/biểu đồ trắng đen (`docs/figures/`) và 7 sơ đồ draw.io (`docs/diagrams/`) |
 | `pyproject.toml`, `requirements.txt` | Cấu hình gói Python, Pytest và danh sách thư viện phụ thuộc |
 
 ## Hướng dẫn cài đặt và chạy chương trình
@@ -50,7 +51,7 @@ pip install -r requirements.txt
 python -m pytest tests/unit tests/negative -v
 ```
 
-Kết quả kiểm chứng hiện tại: **31 passed, 1 warning in 0.82s**.
+Kết quả kiểm chứng hiện tại: **31 passed, 1 warning in 0.64s**.
 
 ### 3. Dựng môi trường Lab Docker (chạy thực nghiệm trực tiếp)
 

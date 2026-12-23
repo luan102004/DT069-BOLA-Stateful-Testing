@@ -7,16 +7,20 @@ __pycache__/
 *.env
 *.log
 
-# Khong dua tai lieu bao cao, slide, ban nhap len GitHub (chi giu source code chay project)
+# Khong dua tai lieu bao cao Word, slide, ban nhap email len GitHub
 *.docx
 *.pptx
 report/
 slides/
-docs/
 demo/
 notebooks/
 DT069*.zip
 PROMPT_AI_DT069.md
+docs/EMAIL_GIANG_VIEN.md
+docs/paper_notes/tyag008_VN.pdf
+docs/*.docx
+docs/*.pptx
+docs/~$*
 
 # Khong dua cac script tao bao cao / slide noi bo len GitHub
 scripts/build_*.py
